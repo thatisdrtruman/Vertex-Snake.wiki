@@ -1,0 +1,1 @@
+Just get some paper or any markings on a flat surface. and Lots and lots of rigid sticks, like pencils, pens, or even twigs
